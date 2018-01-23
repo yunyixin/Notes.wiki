@@ -1,5 +1,5 @@
 ## ES6
-**Null Undefiend Boolean Number Object Symbel**
+**Null Undefiend Boolean Number String Symbel**
 
 ### 数组  
 **for...of允许多重循环，注：新数组会立即在内存中生成**
@@ -59,3 +59,4 @@ promise.then(function(value) {
     B.__proto__ === A // true
     B.prototype.__proto__ === A.prototype // true
     ````
+- async-await 简洁
