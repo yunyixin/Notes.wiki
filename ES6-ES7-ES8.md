@@ -1,6 +1,9 @@
 ## ES6
 **Null Undefiend Boolean Number String Symbel**
 
+### module  
+Module 是动态的加载，导入的是变量的 只读引用 ，而不是拷贝
+
 ### 数组  
 **for...of允许多重循环，注：新数组会立即在内存中生成**
 <code>
@@ -59,4 +62,6 @@ promise.then(function(value) {
     B.__proto__ === A // true
     B.prototype.__proto__ === A.prototype // true
     ````
-- async-await 简洁
+- async-await 简洁 es7
+
+- ES6 两个新特性 Proxy 和 Reflect 是 JavaScript 关于对象元编程能力的扩展。
