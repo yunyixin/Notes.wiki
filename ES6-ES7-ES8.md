@@ -1,3 +1,63 @@
+## ES5 ##
+
+encodeURI  编码  
+decodeURI  解码  
+eval('以js语句执行')  
+isFinite() 有限数值  
+isNaN()    如果给定值为NaN，则返回true  
+parseFloat 解析一个字符串参数并返回浮点数（小数部分）  
+parseInt  解析一个字符串参数并返回整数部分   
+
+**原型**  
+> 每个函数都有预设的prototype属性  
+> 实例.__proto__ => 类名.prototype  
+
+```
+student.prototype = Object.create(Person.prototype)  
+student.prototype.constrctor = student
+```  
+**模块化**
+```
+muduleA = function() {
+  var prop = 1;
+  function() {}
+  return {
+    func: func,
+    prop:prop
+  }
+}()
+```  
+**ES3执行上下文**  
+> excution context 执行上下文EC  
+> varable object   变量对象 VO  
+>    1. 变量  
+>    2. 函数声明（形参）
+>         
+> activity obj  激活对象 AO = { arguments: <Arg0>}  
+
+**执行顺序**
+1. 变量初始化阶段  
+    VO顺序：
+    1. 函数参数，若未传入，初始值undefined  
+    2. 函数声明，冲突时覆盖  
+    3. 变量声明， 初始值undefined， 冲突忽略  
+2. 代码执行阶段  
+   顺序执行 
+ 
+**创建函数方法**  
+1. 函数声明  
+2. 函数表达式（函数字面量）  
+3. 构造器 new Function  
+4. call apply bind  
+
+**this作用域**  
+1. 全局this === windows  
+2. 作为对象方法的函数this， 调用者this  
+3. get/set  
+4. call apply bind  
+5. bind与this （>=ie9）  
+
+
 ## ES6
 **Null Undefiend Boolean Number String Symbel**
 
